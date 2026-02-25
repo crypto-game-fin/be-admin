@@ -1,0 +1,29 @@
+# Environment variables (chứa private keys, API keys)
+.env
+.env.*
+!.env.example
+
+# RSA keys (dùng để mã hoá wallet addresses)
+/crypto-key/
+
+# RPC API keys (Infura, getblock, Alchemy... + passwords)
+/rpc-keys/json-keys/
+
+# Crypto wallet private keys & seed phrase
+/fund-wallet/json-wallets/
+
+# Build artifacts
+*.out
+/bin/
+/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Go module cache
+/vendor/
